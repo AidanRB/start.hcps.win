@@ -26,9 +26,9 @@
     "date": "2024-05-08"
   },
   {
-    "alt": "Gitea",
-    "img": "gitea.svg",
-    "url": "https://gitea.hcps.org/",
+    "alt": "Forgejo",
+    "img": "forgejo.svg",
+    "url": "https://git.hcps.org/",
     "status": "graduated",
     "date": "2024-04-15"
   },
@@ -83,8 +83,20 @@
   {
     "alt": "Gophish",
     "img": "gophish.png",
-    "url": "https://gophish.hcps.win/",
-    "status": "killed",
+    "url": "https://gophish.hcps.org/",
+    "status": "graduated",
     "date": "2026-05-01"
+  },
+  {
+    "alt": "Graylog",
+    "img": "graylog.png",
+    "url": "https://graylog.hcps.org/",
+    "date": "2026-10-20"
+  },
+  {
+    "alt": "CloneDeploy",
+    "img": "clonedeploy.svg",
+    "url": "https://clonedeploy.hcps.win/",
+    "date": "2026-11-30"
   }
 ]

@@ -50,7 +50,9 @@ div.panel {
 }
 
 .panel.google img {
-    height: 40px;
+    width: 118px;
+    width: fit-content;
+    max-width: 118px;
 }
 
 .quarter {
